@@ -1,21 +1,33 @@
-# Projects ni Bes 😊
+# Projects by Jeffrey
 
-Apat na Python projects, gawa sa Termux, bago mag-iyakan!
+Four Python projects built entirely on Termux (Android) — file management, backup automation, library management, and merge tracking.
 
-## 1. Linis ni Bes 🧹
-File organizer - by category + by date, duplicate check gamit MD5, safe rename, validation pag nag-Enter lang si user.
-`python linis-ni-bes/linis_v3.2_hybrid.py`
+## Projects
 
-## 2. Email Backup ni Bes 📧
-Send ng multiple files sa Gmail, may `all`, may sariling Subject + Message sa UI!
-`python email-backup/email_backup.py`
+### 1. Linis - File Organizer 🧹
+`linis-ni-bes/linis_v3.2_hybrid.py`
 
-## 3. Library ni Bes 📚
-Library system - pang-manage ng books!
-`python library/library_final.py`
+A safe file organizer for Android storage.
 
-## 4. Merge Tracker ni Bes 📊
-Merge tracker - pang-track ng merges!
-`python merge-tracker/merge_tracker_v6.py`
+- Organizes files by category and by date
+- Duplicate detection using MD5 hash, not just filename
+- Safe rename: if a file already exists, only the duplicate is renamed with a timestamp
+- Input validation: empty input re-prompts instead of using a default folder
+- Built-in menu for cleaning + email backup
 
-Gawa ni Bes, sa Termux. GutHib, este GitHub na! 😂
+Run:
+```bash
+python linis-ni-bes/linis_v3.2_hybrid.py
+python email-backup/email_backup.py
+python library/library_final.py
+python merge-tracker/merge_tracker_v6.py
+
+## Tech Stack
+- Python 3
+- Termux (Android)
+- Git / GitHub
+- Gmail SMTP
+
+## Author
+Jeffrey Forgalidad
+Built on Termux, learning Python by building real tools.
