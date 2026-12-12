@@ -1,6 +1,6 @@
 # Projects by Jeffrey
 
-Four Python projects built entirely on Termux (Android) — file management, backup automation, library management, and merge tracking.
+Four Python projects built on Android using Termux and Pydroid3 — file management, backup automation, library management, and merge tracking.
 
 ## Projects
 
@@ -25,9 +25,10 @@ python merge-tracker/merge_tracker_v6.py
 ## Tech Stack
 - Python 3
 - Termux (Android)
+- Pydroid3 (Android)
 - Git / GitHub
 - Gmail SMTP
 
 ## Author
 Jeffrey Forgalidad
-Built on Termux, learning Python by building real tools.
+Built on Android with Termux and Pydroid3, learning Python by building real tools.
